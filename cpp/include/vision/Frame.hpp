@@ -1,30 +1,46 @@
 
-#pragma once            //防止头文件被重复包含
+#pragma once
 
 #include <opencv2/core.hpp>
+
 #include <chrono>
 #include <cstdint>
 #include <cstddef>
 
-namespace vision        //避免不同模块的命名冲突
+namespace vision
 {
 
-class Frame             
+class Frame
 {
-public:                 //对外提供的操作接口
+public:
     using Clock = std::chrono::steady_clock;
 
+    // Constructor
     Frame(std::uint64_t id,
           const cv::Mat& image,
           Clock::time_point timestamp = Clock::now());
 
-    std::uint64_t id() const;           //固定宽度的64位无符号整数
+    // Copy constructor
+    Frame(const Frame& other);
 
-    const cv::Mat& image() const;       //通过常量引用传递图像
+    // Copy assignment
+    Frame& operator=(const Frame& other);
 
-    Clock::time_point timestamp() const;    //保存时间点
+    // Move constructor
+    Frame(Frame&& other) noexcept = default;
 
-    //函数末尾的const，表示成员函数不会修改对象的普通成员
+    // Move assignment
+    Frame& operator=(Frame&& other) noexcept = default;
+
+    // Destructor
+    ~Frame() = default;
+
+    std::uint64_t id() const;
+
+    const cv::Mat& image() const;
+
+    Clock::time_point timestamp() const;
+
     int width() const;
 
     int height() const;
@@ -35,7 +51,7 @@ public:                 //对外提供的操作接口
 
     bool empty() const;
 
-private:            //类内部保存的数据
+private:
     std::uint64_t id_;
     cv::Mat image_;
     Clock::time_point timestamp_;

@@ -1,6 +1,9 @@
 
 #include "vision/Frame.hpp"
 
+#include <stdexcept>
+#include <utility>
+
 namespace vision
 {
 
@@ -11,6 +14,34 @@ Frame::Frame(std::uint64_t id,
       image_(image.clone()),
       timestamp_(timestamp)
 {
+    if (image.empty())
+    {
+        throw std::invalid_argument(
+            "Frame cannot contain an empty image"
+        );
+    }
+}
+
+Frame::Frame(const Frame& other)
+    : id_(other.id_),
+      image_(other.image_.clone()),
+      timestamp_(other.timestamp_)
+{
+}
+
+Frame& Frame::operator=(const Frame& other)
+{
+    if (this != &other)
+    {
+        // Clone first to provide strong exception safety
+        cv::Mat copiedImage = other.image_.clone();
+
+        id_ = other.id_;
+        image_ = std::move(copiedImage);
+        timestamp_ = other.timestamp_;
+    }
+
+    return *this;
 }
 
 std::uint64_t Frame::id() const
