@@ -1,0 +1,23 @@
+# Build files
+build/
+cmake-build-*/
+
+# IDE
+.vscode/
+
+# Datasets
+datasets/
+
+# Model binaries
+*.onnx
+*.engine
+*.pt
+*.pth
+
+# Python
+__pycache__/
+.venv/
+
+# Logs
+*.log
+logs/

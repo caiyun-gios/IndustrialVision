@@ -1,0 +1,21 @@
+# Industrial Vision Edge System
+
+## Project Overview
+
+An industrial anomaly detection system based on
+Jetson Orin Nano Super and C++17.
+
+## Development Environment
+
+- Ubuntu 22.04.5 LTS
+- Jetson Linux R36.4.7
+- GCC/G++ 11.4.0
+- CMake 3.22.1
+- OpenCV 4.10.0
+- CUDA 12.6
+- TensorRT 10.7
+- Python 3.10.12
+
+## Development Progress
+
+- Day 1: Environment verification and project initialization.
