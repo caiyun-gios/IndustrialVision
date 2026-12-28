@@ -17,6 +17,7 @@ find_package(Threads REQUIRED)
 # Core static library
 add_library(vision_core STATIC
     src/Frame.cpp
+    src/Timer.cpp
 )
 
 target_include_directories(vision_core
@@ -53,4 +54,14 @@ target_compile_options(vision_app
     -Wall
     -Wextra
     -Wpedantic
+)
+
+add_executable(timer_demo
+    apps/timer_demo.cpp
+)
+
+target_link_libraries(timer_demo
+    PRIVATE
+    vision_core
+    Threads::Threads    
 )
