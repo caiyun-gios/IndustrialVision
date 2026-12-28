@@ -19,3 +19,4 @@ Jetson Orin Nano Super and C++17.
 ## Development Progress
 
 - Day 1: Environment verification and project initialization.
+- Day 2: Implemented Frame module and core static library.
