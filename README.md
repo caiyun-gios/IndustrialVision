@@ -31,3 +31,7 @@ Jetson Orin Nano Super and C++17.
 
 - Day 6: Learned Linux process and file descriptor management.
 - Implemented POSIX file I/O and fork/waitpid experiments.
+
+- Day 7: Implemented Linux SIGINT and SIGTERM handling.
+- Added graceful application shutdown.
+

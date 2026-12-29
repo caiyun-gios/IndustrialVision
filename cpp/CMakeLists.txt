@@ -94,3 +94,7 @@ add_executable(linux_io_demo
 add_executable(process_demo
     apps/process_demo.cpp
 )
+
+add_executable(signal_demo
+    apps/signal_demo.cpp
+)
