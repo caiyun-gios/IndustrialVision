@@ -22,3 +22,7 @@ Jetson Orin Nano Super and C++17.
 - Day 2: Implemented Frame module and core static library.
 - Day 3: Implemented RAII, smart pointer ownership,
   Frame copy/move semantics and exception handling.
+
+- Day 5: Integrated GDB debugging and GoogleTest.
+- Added Frame and Timer unit tests.
+- Verified Debug and Release builds.

@@ -11,6 +11,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+enable_testing()
+
+find_package(GTest REQUIRED)
 find_package(OpenCV 4 REQUIRED COMPONENTS core)
 find_package(Threads REQUIRED)
 
@@ -65,3 +68,21 @@ target_link_libraries(timer_demo
     vision_core
     Threads::Threads    
 )
+
+add_executable(debug_demo
+    apps/debug_demo.cpp
+)
+
+add_executable(vision_tests
+    tests/test_frame.cpp
+    tests/test_timer.cpp
+)
+
+target_link_libraries(vision_tests
+    PRIVATE
+    vision_core
+    GTest::gtest_main
+    Threads::Threads
+)
+include(GoogleTest)
+gtest_discover_tests(vision_tests)
