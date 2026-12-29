@@ -35,3 +35,5 @@ Jetson Orin Nano Super and C++17.
 - Day 7: Implemented Linux SIGINT and SIGTERM handling.
 - Added graceful application shutdown.
 
+- Day 8: Implemented C++ multithreading with std::thread.
+- Added thread creation, joining, lambda and timing experiments.

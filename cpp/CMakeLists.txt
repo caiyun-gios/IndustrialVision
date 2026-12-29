@@ -98,3 +98,31 @@ add_executable(process_demo
 add_executable(signal_demo
     apps/signal_demo.cpp
 )
+
+add_executable(thread_demo
+    apps/thread_demo.cpp
+)
+
+target_link_libraries(thread_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(multi_thread_demo
+    apps/multi_thread_demo.cpp
+)
+
+target_link_libraries(multi_thread_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(thread_timing_demo
+    apps/thread_timing_demo.cpp
+)
+
+target_link_libraries(thread_timing_demo
+    PRIVATE
+    vision_core
+    Threads::Threads
+)
