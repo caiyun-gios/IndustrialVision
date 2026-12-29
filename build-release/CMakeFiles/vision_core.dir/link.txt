@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvision_core.a CMakeFiles/vision_core.dir/src/Frame.cpp.o CMakeFiles/vision_core.dir/src/Timer.cpp.o
+/usr/bin/ranlib libvision_core.a

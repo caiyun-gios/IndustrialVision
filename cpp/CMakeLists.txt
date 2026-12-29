@@ -86,3 +86,11 @@ target_link_libraries(vision_tests
 )
 include(GoogleTest)
 gtest_discover_tests(vision_tests)
+
+add_executable(linux_io_demo
+    apps/linux_io_demo.cpp
+)
+
+add_executable(process_demo
+    apps/process_demo.cpp
+)

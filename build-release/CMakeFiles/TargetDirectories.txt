@@ -1,0 +1,8 @@
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/vision_core.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/vision_app.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/timer_demo.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/debug_demo.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/vision_tests.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/test.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/edit_cache.dir
+/home/jetson/projects/IndustrialVision/build-release/CMakeFiles/rebuild_cache.dir

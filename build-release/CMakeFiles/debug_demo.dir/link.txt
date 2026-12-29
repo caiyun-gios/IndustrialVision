@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/debug_demo.dir/apps/debug_demo.cpp.o -o debug_demo   -L/usr/local/cuda-12.6/lib64 

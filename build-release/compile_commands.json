@@ -1,0 +1,37 @@
+[
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_core.dir/src/Frame.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/src/Frame.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/src/Frame.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_core.dir/src/Timer.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/src/Timer.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/src/Timer.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_app.dir/apps/main.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/main.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/main.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -std=c++17 -o CMakeFiles/timer_demo.dir/apps/timer_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/timer_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/timer_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=c++17 -o CMakeFiles/debug_demo.dir/apps/debug_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/debug_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/debug_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -DGTEST_HAS_PTHREAD=1 -std=c++17 -o CMakeFiles/vision_tests.dir/tests/test_frame.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/tests/test_frame.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/tests/test_frame.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-release",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -O3 -DNDEBUG -DGTEST_HAS_PTHREAD=1 -std=c++17 -o CMakeFiles/vision_tests.dir/tests/test_timer.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/tests/test_timer.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/tests/test_timer.cpp"
+}
+]
