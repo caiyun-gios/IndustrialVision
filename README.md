@@ -48,3 +48,15 @@ Jetson Orin Nano Super and C++17.
 - Implemented multiple consumer threads.
 - Verified queue draining and graceful thread shutdown.
 
+- Day 11: Implemented atomic operations and thread stop control.
+- Added thread-safe BoundedQueue template.
+- Implemented blocking push and pop operations.
+- Added queue capacity control and graceful shutdown.
+- Verified empty and full queue shutdown behavior.
+
+- Day 11: Implemented atomic operations and thread stop control.
+- Added thread-safe BoundedQueue template.
+- Implemented blocking push and pop operations.
+- Added queue capacity control and graceful shutdown.
+- Verified empty and full queue shutdown behavior.
+

@@ -189,3 +189,42 @@ target_link_libraries(multi_consumer_demo
     PRIVATE
     Threads::Threads
 )
+
+add_executable(atomic_demo
+    apps/atomic_demo.cpp
+)
+
+target_link_libraries(atomic_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(atomic_stop_demo
+    apps/atomic_stop_demo.cpp
+)
+
+target_link_libraries(atomic_stop_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(bounded_queue_demo
+    apps/bounded_queue_demo.cpp
+)
+
+target_link_libraries(bounded_queue_demo
+    PRIVATE
+    vision_core
+    Threads::Threads
+)
+
+add_executable(queue_shutdown_demo
+    apps/queue_shutdown_demo.cpp
+)
+
+target_link_libraries(queue_shutdown_demo
+    PRIVATE
+    vision_core
+    Threads::Threads
+)
+
