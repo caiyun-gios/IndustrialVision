@@ -162,3 +162,30 @@ target_link_libraries(thread_safe_output
     PRIVATE
     Threads::Threads
 )
+
+add_executable(condition_variable_demo
+    apps/condition_variable_demo.cpp
+)
+
+target_link_libraries(condition_variable_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(producer_consumer_demo
+    apps/producer_consumer_demo.cpp
+)
+
+target_link_libraries(producer_consumer_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(multi_consumer_demo
+    apps/multi_consumer_demo.cpp
+)
+
+target_link_libraries(multi_consumer_demo
+    PRIVATE
+    Threads::Threads
+)

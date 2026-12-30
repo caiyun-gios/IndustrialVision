@@ -43,3 +43,8 @@ Jetson Orin Nano Super and C++17.
 - Verified shared counter correctness.
 - Implemented thread-safe console output.
 
+- Day 10: Implemented condition variable synchronization.
+- Added producer-consumer experiments.
+- Implemented multiple consumer threads.
+- Verified queue draining and graceful thread shutdown.
+
