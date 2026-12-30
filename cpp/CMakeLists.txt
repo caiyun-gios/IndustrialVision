@@ -126,3 +126,39 @@ target_link_libraries(thread_timing_demo
     vision_core
     Threads::Threads
 )
+
+add_executable(race_condition_demo
+    apps/race_condition_demo.cpp
+)
+
+target_link_libraries(race_condition_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(mutex_demo
+    apps/mutex_demo.cpp
+)
+
+target_link_libraries(mutex_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(unique_lock_demo
+    apps/unique_lock_demo.cpp
+)
+
+target_link_libraries(unique_lock_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(thread_safe_output
+    apps/thread_safe_output.cpp
+)
+
+target_link_libraries(thread_safe_output
+    PRIVATE
+    Threads::Threads
+)

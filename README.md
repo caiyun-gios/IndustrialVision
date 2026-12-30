@@ -37,3 +37,9 @@ Jetson Orin Nano Super and C++17.
 
 - Day 8: Implemented C++ multithreading with std::thread.
 - Added thread creation, joining, lambda and timing experiments.
+
+- Day 9: Implemented mutex-based thread synchronization.
+- Added lock_guard and unique_lock experiments.
+- Verified shared counter correctness.
+- Implemented thread-safe console output.
+
