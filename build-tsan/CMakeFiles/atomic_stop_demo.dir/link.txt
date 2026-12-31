@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -fsanitize=thread CMakeFiles/atomic_stop_demo.dir/apps/atomic_stop_demo.cpp.o -o atomic_stop_demo   -L/usr/local/cuda-12.6/lib64  -Wl,-rpath,/usr/local/cuda-12.6/lib64 

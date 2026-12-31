@@ -1,0 +1,5 @@
+if(EXISTS "/home/jetson/projects/IndustrialVision/build-asan/vision_tests[1]_tests.cmake")
+  include("/home/jetson/projects/IndustrialVision/build-asan/vision_tests[1]_tests.cmake")
+else()
+  add_test(vision_tests_NOT_BUILT vision_tests_NOT_BUILT)
+endif()

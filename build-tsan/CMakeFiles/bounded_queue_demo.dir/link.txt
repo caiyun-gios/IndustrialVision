@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -fsanitize=thread CMakeFiles/bounded_queue_demo.dir/apps/bounded_queue_demo.cpp.o -o bounded_queue_demo   -L/usr/local/cuda-12.6/lib64  -Wl,-rpath,/usr/local/cuda-12.6/lib64:/usr/local/lib libvision_core.a /usr/local/lib/libopencv_core.so.4.10.0 /usr/local/lib/libopencv_cudev.so.4.10.0 

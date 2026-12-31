@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address,undefined -g -O0 -fno-omit-frame-pointer -g -fsanitize=address,undefined CMakeFiles/atomic_demo.dir/apps/atomic_demo.cpp.o -o atomic_demo   -L/usr/local/cuda-12.6/lib64  -Wl,-rpath,/usr/local/cuda-12.6/lib64 

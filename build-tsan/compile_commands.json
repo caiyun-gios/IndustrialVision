@@ -1,0 +1,132 @@
+[
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_core.dir/src/Frame.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/src/Frame.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/src/Frame.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_core.dir/src/Timer.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/src/Timer.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/src/Timer.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -Wall -Wextra -Wpedantic -std=c++17 -o CMakeFiles/vision_app.dir/apps/main.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/main.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/main.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/timer_demo.dir/apps/timer_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/timer_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/timer_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/debug_demo.dir/apps/debug_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/debug_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/debug_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -DGTEST_HAS_PTHREAD=1 -std=c++17 -o CMakeFiles/vision_tests.dir/tests/test_frame.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/tests/test_frame.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/tests/test_frame.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -DGTEST_HAS_PTHREAD=1 -std=c++17 -o CMakeFiles/vision_tests.dir/tests/test_timer.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/tests/test_timer.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/tests/test_timer.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/linux_io_demo.dir/apps/linux_io_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/linux_io_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/linux_io_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/process_demo.dir/apps/process_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/process_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/process_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/signal_demo.dir/apps/signal_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/signal_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/signal_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/thread_demo.dir/apps/thread_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/thread_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/thread_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/multi_thread_demo.dir/apps/multi_thread_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/multi_thread_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/multi_thread_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/thread_timing_demo.dir/apps/thread_timing_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/thread_timing_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/thread_timing_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/race_condition_demo.dir/apps/race_condition_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/race_condition_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/race_condition_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/mutex_demo.dir/apps/mutex_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/mutex_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/mutex_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/unique_lock_demo.dir/apps/unique_lock_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/unique_lock_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/unique_lock_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/thread_safe_output.dir/apps/thread_safe_output.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/thread_safe_output.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/thread_safe_output.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/condition_variable_demo.dir/apps/condition_variable_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/condition_variable_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/condition_variable_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/producer_consumer_demo.dir/apps/producer_consumer_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/producer_consumer_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/producer_consumer_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/multi_consumer_demo.dir/apps/multi_consumer_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/multi_consumer_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/multi_consumer_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/atomic_demo.dir/apps/atomic_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/atomic_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/atomic_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/atomic_stop_demo.dir/apps/atomic_stop_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/atomic_stop_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/atomic_stop_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/bounded_queue_demo.dir/apps/bounded_queue_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/bounded_queue_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/bounded_queue_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++  -I/home/jetson/projects/IndustrialVision/cpp/include -isystem /usr/local/include/opencv4 -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/queue_shutdown_demo.dir/apps/queue_shutdown_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/queue_shutdown_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/queue_shutdown_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/deadlock_demo.dir/apps/deadlock_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/deadlock_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/deadlock_demo.cpp"
+},
+{
+  "directory": "/home/jetson/projects/IndustrialVision/build-tsan",
+  "command": "/usr/bin/c++   -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -std=c++17 -o CMakeFiles/tsan_race_demo.dir/apps/tsan_race_demo.cpp.o -c /home/jetson/projects/IndustrialVision/cpp/apps/tsan_race_demo.cpp",
+  "file": "/home/jetson/projects/IndustrialVision/cpp/apps/tsan_race_demo.cpp"
+}
+]

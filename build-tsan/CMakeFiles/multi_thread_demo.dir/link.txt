@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -fsanitize=thread CMakeFiles/multi_thread_demo.dir/apps/multi_thread_demo.cpp.o -o multi_thread_demo   -L/usr/local/cuda-12.6/lib64  -Wl,-rpath,/usr/local/cuda-12.6/lib64 

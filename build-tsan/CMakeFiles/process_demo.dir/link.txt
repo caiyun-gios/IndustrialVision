@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -g -O1 -fno-omit-frame-pointer -g -fsanitize=thread CMakeFiles/process_demo.dir/apps/process_demo.cpp.o -o process_demo   -L/usr/local/cuda-12.6/lib64 

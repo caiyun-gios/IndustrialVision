@@ -60,3 +60,8 @@ Jetson Orin Nano Super and C++17.
 - Added queue capacity control and graceful shutdown.
 - Verified empty and full queue shutdown behavior.
 
+- Day 12: Implemented deadlock prevention using scoped_lock.
+- Added ThreadSanitizer data race detection experiment.
+- Added AddressSanitizer memory error detection.
+- Implemented multi-producer multi-consumer stress testing.
+- Verified BoundedQueue with 100000 tasks.

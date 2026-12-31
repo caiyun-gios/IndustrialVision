@@ -85,7 +85,7 @@ target_link_libraries(vision_tests
     Threads::Threads
 )
 include(GoogleTest)
-gtest_discover_tests(vision_tests)
+gtest_discover_tests(vision_tests PROPERTIES DISCOVERY_TIMEOUT 60)
 
 add_executable(linux_io_demo
     apps/linux_io_demo.cpp
@@ -228,3 +228,43 @@ target_link_libraries(queue_shutdown_demo
     Threads::Threads
 )
 
+add_executable(deadlock_demo
+    apps/deadlock_demo.cpp
+)
+
+target_link_libraries(deadlock_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(tsan_race_demo
+    apps/tsan_race_demo.cpp
+)
+
+target_link_libraries(tsan_race_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(asan_demo
+    apps/asan_demo.cpp
+)
+
+target_link_libraries(asan_demo
+    PRIVATE
+    Threads::Threads
+)
+
+add_executable(queue_stress_demo
+    apps/queue_stress_demo.cpp
+)
+
+target_include_directories(queue_stress_demo
+    PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+)
+
+target_link_libraries(queue_stress_demo
+    PRIVATE
+    Threads::Threads
+)
